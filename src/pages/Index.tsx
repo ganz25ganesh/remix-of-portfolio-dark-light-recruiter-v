@@ -1,15 +1,14 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, Briefcase, Users, Target, LineChart, MousePointerClick, Workflow, Sparkles, Quote, Star } from "lucide-react";
+import { ArrowRight, Briefcase, Users, Target, LineChart, MousePointerClick, Workflow, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import Seo from "@/components/site/Seo";
 import SectionHeading from "@/components/site/SectionHeading";
 import GlassCard from "@/components/site/GlassCard";
 import StatCounter from "@/components/site/StatCounter";
 import Marquee from "@/components/site/Marquee";
-import { caseStudies, faqs, posts, skills, testimonials, certifications, site } from "@/data/site";
+import { caseStudies, skills, site } from "@/data/site";
 
 const iconMap = { Target, LineChart, MousePointerClick, Workflow } as const;
 
