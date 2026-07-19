@@ -33,7 +33,6 @@ export default function Footer() {
             <li><Link to="/about" className="hover:text-foreground">About</Link></li>
             <li><Link to="/experience" className="hover:text-foreground">Experience</Link></li>
             <li><Link to="/case-studies" className="hover:text-foreground">Case Studies</Link></li>
-            <li><Link to="/blog" className="hover:text-foreground">Blog</Link></li>
           </ul>
         </div>
 
