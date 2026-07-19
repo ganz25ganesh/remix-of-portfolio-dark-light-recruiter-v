@@ -10,7 +10,6 @@ const links = [
   { to: "/about", label: "About" },
   { to: "/experience", label: "Experience" },
   { to: "/case-studies", label: "Case Studies" },
-  { to: "/services", label: "Services" },
   { to: "/blog", label: "Blog" },
   { to: "/contact", label: "Contact" },
 ];
@@ -60,7 +59,7 @@ export default function Nav() {
         <div className="hidden lg:flex items-center gap-2">
           <ThemeToggle />
           <Button asChild variant="outline-glow" size="sm"><Link to="/resume">Hire Me</Link></Button>
-          <Button asChild variant="hero" size="sm"><Link to="/contact">Work With Me</Link></Button>
+          <Button asChild variant="hero" size="sm"><Link to="/contact">Contact</Link></Button>
         </div>
 
         <div className="lg:hidden flex items-center gap-2">
@@ -95,7 +94,7 @@ export default function Nav() {
             ))}
             <div className="flex gap-2 pt-2">
               <Button asChild variant="outline-glow" className="flex-1"><Link to="/resume">Hire Me</Link></Button>
-              <Button asChild variant="hero" className="flex-1"><Link to="/contact">Work With Me</Link></Button>
+              <Button asChild variant="hero" className="flex-1"><Link to="/contact">Contact</Link></Button>
             </div>
           </div>
         </div>
