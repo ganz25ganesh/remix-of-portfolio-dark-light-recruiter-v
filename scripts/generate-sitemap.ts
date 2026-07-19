@@ -18,7 +18,6 @@ const staticRoutes: SitemapEntry[] = [
   { path: "/about", changefreq: "monthly", priority: "0.7" },
   { path: "/experience", changefreq: "monthly", priority: "0.7" },
   { path: "/case-studies", changefreq: "monthly", priority: "0.9" },
-  { path: "/services", changefreq: "monthly", priority: "0.9" },
   { path: "/blog", changefreq: "weekly", priority: "0.8" },
   { path: "/contact", changefreq: "yearly", priority: "0.6" },
   { path: "/resume", changefreq: "monthly", priority: "0.8" },

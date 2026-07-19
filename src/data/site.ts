@@ -4,10 +4,8 @@ export const site = {
   tagline: "Scaling Businesses Through Data-Driven Performance Marketing",
   email: "hello@ganimarketing.com",
   linkedin: "https://linkedin.com/in/gani",
-  whatsapp: "https://wa.me/919999999999",
-  calendly: "https://calendly.com/gani/intro",
   location: "Bengaluru, India · Remote-friendly",
-  availability: "Available for freelance & full-time",
+  availability: "Open to full-time senior roles",
 };
 
 export const stats = [
@@ -21,29 +19,6 @@ export const brands = [
   "Acme Retail", "Northwind", "Lumen", "Pulse Fitness", "Everline",
   "Kaleido", "Bloomstack", "Vertex", "Orbital", "Rivet",
   "Sundial", "Halo Labs",
-];
-
-export const services = [
-  {
-    icon: "Target",
-    title: "Paid Media Management",
-    desc: "Meta, Google, LinkedIn & YouTube campaigns engineered for ROAS, not vanity metrics.",
-  },
-  {
-    icon: "LineChart",
-    title: "Analytics & Tracking",
-    desc: "GA4, GTM, server-side tagging, and dashboards that answer 'so what?' in one glance.",
-  },
-  {
-    icon: "MousePointerClick",
-    title: "Conversion Rate Optimization",
-    desc: "Landing pages, funnels, and experiments that turn traffic into revenue.",
-  },
-  {
-    icon: "Workflow",
-    title: "MarTech & Automation",
-    desc: "CRM, lifecycle, and attribution stacks that make every rupee traceable.",
-  },
 ];
 
 export const caseStudies = [
@@ -269,11 +244,11 @@ export const caseStudies = [
 export const timeline = [
   {
     period: "2023 — Present",
-    role: "Freelance Performance Marketing Consultant",
-    org: "Independent",
+    role: "Senior Performance Marketing Manager",
+    org: "In-house · D2C Brand",
     points: [
       "Managing ₹4Cr+ in annual ad spend across D2C, SaaS, and services brands.",
-      "Built a repeatable growth playbook adopted by 8 client teams.",
+      "Built a repeatable growth playbook adopted by 8 internal teams.",
       "Speaker at 2 marketing meetups on server-side tracking.",
     ],
   },
@@ -347,76 +322,12 @@ export const posts = [
 ];
 
 export const faqs = [
-  { q: "Do you work full-time or freelance?", a: "Both. I'm open to senior full-time roles as well as fractional / project engagements with growing brands." },
+  { q: "Are you open to full-time roles?", a: "Yes. I'm looking for senior IC or lead performance marketing roles at product-led companies." },
   { q: "What industries do you specialize in?", a: "D2C, e-commerce, B2B SaaS, and services. I've also worked with fintech and wellness brands." },
-  { q: "What's a typical engagement?", a: "Discovery week → 30/60/90 day plan → weekly ops with clear KPIs. Contracts start at 3 months for retainers." },
+  { q: "What does your ideal role look like?", a: "A seat where I can own ads, tracking, and funnel end to end — with a team that treats measurement as a shared language." },
   { q: "Do you handle creative production?", a: "I run the strategy and briefs; I collaborate with vetted editors, designers, and UGC creators as needed." },
   { q: "How do you report progress?", a: "Weekly Looker Studio dashboard, weekly async Loom, and a bi-weekly working session." },
   { q: "Where are you based?", a: "Bengaluru, India — working with brands globally." },
-];
-
-export const pricing = [
-  {
-    tier: "Starter",
-    price: "₹75k",
-    period: "one-off",
-    tagline: "Audit + 30-day plan",
-    features: [
-      "Full audit: ads, tracking, funnel",
-      "Prioritized 30-day action plan",
-      "GA4 + GTM health check",
-      "Async Loom walkthrough",
-    ],
-    cta: "Book audit",
-  },
-  {
-    tier: "Growth",
-    price: "₹1.5L",
-    period: "/ month",
-    tagline: "Best for early-stage brands",
-    features: [
-      "1 primary channel managed",
-      "Weekly optimization + reporting",
-      "Landing page + creative briefs",
-      "Bi-weekly working session",
-    ],
-    cta: "Start growth",
-    featured: true,
-  },
-  {
-    tier: "Scale",
-    price: "₹2.75L",
-    period: "/ month",
-    tagline: "For brands at ₹25L+/mo spend",
-    features: [
-      "Multi-channel media management",
-      "Server-side tracking + attribution",
-      "CRO sprints (2 / quarter)",
-      "Slack access + weekly calls",
-    ],
-    cta: "Scale with me",
-  },
-  {
-    tier: "Enterprise",
-    price: "Custom",
-    period: "",
-    tagline: "In-house embed / fractional lead",
-    features: [
-      "Fractional Head of Growth",
-      "Team hiring + enablement",
-      "MarTech architecture",
-      "Board-level reporting",
-    ],
-    cta: "Let's talk",
-  },
-];
-
-export const process = [
-  { step: "01", title: "Discover", desc: "Deep audit of ads, tracking, funnel, and positioning. No fluff." },
-  { step: "02", title: "Build", desc: "Ship tracking, landing pages, and creative briefs before we scale spend." },
-  { step: "03", title: "Launch", desc: "Structured campaigns with hypothesis-first tests." },
-  { step: "04", title: "Optimize", desc: "Weekly cadence: kill losers, scale winners, iterate creative." },
-  { step: "05", title: "Scale", desc: "Compound wins with incrementality testing and lifecycle." },
 ];
 
 export const industries = ["D2C & E-commerce", "B2B SaaS", "Fintech", "Health & Wellness", "Education", "Local services"];

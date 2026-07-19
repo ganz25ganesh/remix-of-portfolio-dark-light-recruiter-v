@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { z } from "zod";
-import { Calendar, Linkedin, Mail, MessageCircle, Send } from "lucide-react";
+import { Linkedin, Mail, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -44,7 +44,7 @@ export default function Contact() {
 
   return (
     <>
-      <Seo title="Contact — Gani" description="Get in touch — freelance, full-time, or a quick question." path="/contact" />
+      <Seo title="Contact — Gani" description="Get in touch — full-time opportunities, questions, or just to say hi." path="/contact" />
       <section className="container-wide pt-16 md:pt-24 pb-12">
         <SectionHeading
           eyebrow="Contact"
@@ -62,7 +62,7 @@ export default function Contact() {
               <Field label="Company (optional)" name="company" error={errors.company} />
               <div>
                 <Label htmlFor="message">Message</Label>
-                <Textarea id="message" name="message" rows={6} className="mt-2 bg-background/50" placeholder="What are you working on? Timeline? Budget range?" />
+                <Textarea id="message" name="message" rows={6} className="mt-2 bg-background/50" placeholder="What role are you hiring for? Timeline? Questions?" />
                 {errors.message && <p className="mt-1 text-xs text-destructive">{errors.message}</p>}
               </div>
               <Button type="submit" variant="hero" size="lg" disabled={submitting} className="w-full sm:w-auto">
@@ -82,8 +82,6 @@ export default function Contact() {
 
             <ContactRow icon={Mail} label="Email" value={site.email} href={`mailto:${site.email}`} />
             <ContactRow icon={Linkedin} label="LinkedIn" value="/in/gani" href={site.linkedin} />
-            <ContactRow icon={MessageCircle} label="WhatsApp" value="Chat now" href={site.whatsapp} />
-            <ContactRow icon={Calendar} label="Calendly" value="Book a 20-min call" href={site.calendly} />
           </div>
         </div>
       </section>

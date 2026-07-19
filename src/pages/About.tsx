@@ -26,7 +26,7 @@ export default function About() {
 
       <section className="container-narrow mt-8 space-y-6 text-base md:text-lg leading-relaxed text-muted-foreground">
         <p>I started as an analyst — spreadsheets, GA, and a lot of naive reporting. I got obsessed with why numbers moved, not just what they were. That obsession is what pulled me into media buying, then into tracking, then into the full growth stack.</p>
-        <p>Today I split my time between senior in-house work and a handful of fractional engagements. My sweet spot is founder-led brands doing ₹5L–₹1Cr/month in ad spend where growth has stalled and the answer isn't "more budget."</p>
+        <p>Today I'm focused on senior in-house and lead roles where I can own the full growth stack end to end. My sweet spot is product-led companies doing ₹5L–₹1Cr/month in ad spend where growth has stalled and the answer isn't "more budget."</p>
         <p>I care about three things: honest measurement, creative velocity, and a funnel that converts. Everything else is a distraction.</p>
       </section>
 

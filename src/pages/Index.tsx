@@ -9,7 +9,7 @@ import SectionHeading from "@/components/site/SectionHeading";
 import GlassCard from "@/components/site/GlassCard";
 import StatCounter from "@/components/site/StatCounter";
 import Marquee from "@/components/site/Marquee";
-import { caseStudies, faqs, posts, services, skills, testimonials, certifications, site } from "@/data/site";
+import { caseStudies, faqs, posts, skills, testimonials, certifications, site } from "@/data/site";
 
 const iconMap = { Target, LineChart, MousePointerClick, Workflow } as const;
 
@@ -53,10 +53,10 @@ export default function Index() {
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 pt-4">
               <Button asChild variant="hero" size="xl">
-                <Link to="/resume"><Briefcase className="h-4 w-4" /> Hire Me — Full-time</Link>
+                <Link to="/resume"><Briefcase className="h-4 w-4" /> View Resume</Link>
               </Button>
               <Button asChild variant="outline-glow" size="xl">
-                <Link to="/services"><Users className="h-4 w-4" /> Work With Me — Freelance</Link>
+                <Link to="/contact"><Users className="h-4 w-4" /> Get in Touch</Link>
               </Button>
             </div>
           </motion.div>
@@ -73,11 +73,11 @@ export default function Index() {
       {/* JOURNEY */}
       <section className="container-wide mt-24 md:mt-32">
         <SectionHeading
-          eyebrow="Pick your path"
-          title={<>Two audiences. <span className="text-gradient">One operator.</span></>}
-          subtitle="Whether you're hiring for a senior role or looking for a fractional partner — here's the shortest path to what you need."
+          eyebrow="Hiring?"
+          title={<>Everything you need to <span className="text-gradient">evaluate me.</span></>}
+          subtitle="If you're hiring for a senior performance marketing role — here's the shortest path to what you need."
         />
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="max-w-2xl mx-auto">
           <GlassCard className="p-8 md:p-10 group">
             <Briefcase className="h-7 w-7 text-primary mb-4" />
             <h3 className="text-2xl font-semibold">I'm a Recruiter</h3>
@@ -91,22 +91,6 @@ export default function Index() {
               <Button asChild variant="hero"><Link to="/resume">View Resume <ArrowRight className="h-4 w-4" /></Link></Button>
               <Button asChild variant="ghost"><Link to="/experience">Timeline</Link></Button>
               <Button asChild variant="ghost"><Link to="/about">About</Link></Button>
-            </div>
-          </GlassCard>
-
-          <GlassCard className="p-8 md:p-10 group">
-            <Users className="h-7 w-7 text-accent mb-4" />
-            <h3 className="text-2xl font-semibold">I'm a Business</h3>
-            <p className="mt-2 text-muted-foreground">Need a fractional or freelance operator to scale profitably? Start here.</p>
-            <ul className="mt-6 space-y-2 text-sm text-muted-foreground">
-              <li className="flex gap-2"><span className="text-accent">▸</span> Audit → 30/60/90 day plan → weekly ops</li>
-              <li className="flex gap-2"><span className="text-accent">▸</span> Retainer or project-based</li>
-              <li className="flex gap-2"><span className="text-accent">▸</span> Transparent reporting, no fluff</li>
-            </ul>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Button asChild variant="hero"><Link to="/services">See Services <ArrowRight className="h-4 w-4" /></Link></Button>
-              <Button asChild variant="ghost"><Link to="/case-studies">Case Studies</Link></Button>
-              <Button asChild variant="ghost"><Link to="/contact">Book a call</Link></Button>
             </div>
           </GlassCard>
         </div>
@@ -139,30 +123,6 @@ export default function Index() {
               </GlassCard>
             </Link>
           ))}
-        </div>
-      </section>
-
-      {/* SERVICES */}
-      <section className="container-wide mt-24 md:mt-32">
-        <SectionHeading
-          eyebrow="Services"
-          title={<>The full <span className="text-gradient">growth stack.</span></>}
-          subtitle="From first pixel to attribution model — one operator, no handoffs."
-        />
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {services.map((s) => {
-            const Icon = iconMap[s.icon as keyof typeof iconMap];
-            return (
-              <GlassCard key={s.title}>
-                <Icon className="h-6 w-6 text-primary" />
-                <h3 className="mt-4 font-semibold">{s.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{s.desc}</p>
-              </GlassCard>
-            );
-          })}
-        </div>
-        <div className="mt-10 text-center">
-          <Button asChild variant="outline-glow"><Link to="/services">Explore packages & pricing <ArrowRight className="h-4 w-4" /></Link></Button>
         </div>
       </section>
 
@@ -257,10 +217,9 @@ export default function Index() {
             <h2 className="mt-4 text-3xl md:text-5xl font-display font-semibold tracking-tight text-balance">
               Let's build your <span className="text-gradient">next growth chapter.</span>
             </h2>
-            <p className="mt-4 text-muted-foreground max-w-xl mx-auto">Whether it's a full-time seat or a fractional engagement — the fastest way to start is a 20-minute call.</p>
+            <p className="mt-4 text-muted-foreground max-w-xl mx-auto">If you're hiring for a senior performance marketing seat, I'd love to hear about it.</p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Button asChild variant="hero" size="xl"><Link to="/contact">Get in touch <ArrowRight className="h-4 w-4" /></Link></Button>
-              <Button asChild variant="outline-glow" size="xl"><a href={site.calendly} target="_blank" rel="noreferrer">Book a call</a></Button>
             </div>
           </div>
         </div>
