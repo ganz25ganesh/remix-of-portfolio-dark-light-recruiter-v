@@ -24,12 +24,10 @@ const staticRoutes: SitemapEntry[] = [
 ];
 
 const caseStudySlugs = ["d2c-fitness-93-leads", "b2b-saas-pipeline", "ecom-scale-2x"];
-const blogSlugs = ["server-side-tagging-primer", "creative-velocity-beats-budget", "attribution-is-a-conversation", "ga4-mistakes"];
 
 const entries: SitemapEntry[] = [
   ...staticRoutes,
   ...caseStudySlugs.map((s) => ({ path: `/case-studies/${s}`, changefreq: "monthly" as const, priority: "0.7" })),
-  ...blogSlugs.map((s) => ({ path: `/blog/${s}`, changefreq: "monthly" as const, priority: "0.6" })),
 ];
 
 function generateSitemap(entries: SitemapEntry[]) {
