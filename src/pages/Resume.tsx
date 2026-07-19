@@ -5,7 +5,7 @@ import Seo from "@/components/site/Seo";
 import SectionHeading from "@/components/site/SectionHeading";
 import GlassCard from "@/components/site/GlassCard";
 import Timeline from "@/components/site/Timeline";
-import { stats, certifications, site } from "@/data/site";
+import { stats, site } from "@/data/site";
 
 export default function Resume() {
   return (
@@ -46,15 +46,6 @@ export default function Resume() {
       <section className="container-narrow mt-16">
         <SectionHeading align="left" eyebrow="Timeline" title="Experience." />
         <Timeline />
-      </section>
-
-      <section className="container-narrow mt-16">
-        <SectionHeading align="left" eyebrow="Certifications" title="Continuously certified." />
-        <div className="flex flex-wrap gap-2">
-          {certifications.map((c) => (
-            <span key={c} className="rounded-full glass px-4 py-2 text-sm">✓ {c}</span>
-          ))}
-        </div>
       </section>
 
       <section className="container-narrow mt-16 mb-12">

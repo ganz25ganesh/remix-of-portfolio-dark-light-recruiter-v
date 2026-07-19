@@ -10,7 +10,6 @@ const links = [
   { to: "/about", label: "About" },
   { to: "/experience", label: "Experience" },
   { to: "/case-studies", label: "Case Studies" },
-  { to: "/blog", label: "Blog" },
   { to: "/contact", label: "Contact" },
 ];
 

@@ -1,15 +1,14 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, Briefcase, Users, Target, LineChart, MousePointerClick, Workflow, Sparkles, Quote, Star } from "lucide-react";
+import { ArrowRight, Briefcase, Users, Target, LineChart, MousePointerClick, Workflow, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import Seo from "@/components/site/Seo";
 import SectionHeading from "@/components/site/SectionHeading";
 import GlassCard from "@/components/site/GlassCard";
 import StatCounter from "@/components/site/StatCounter";
 import Marquee from "@/components/site/Marquee";
-import { caseStudies, faqs, posts, skills, testimonials, certifications, site } from "@/data/site";
+import { caseStudies, skills, site } from "@/data/site";
 
 const iconMap = { Target, LineChart, MousePointerClick, Workflow } as const;
 
@@ -126,27 +125,6 @@ export default function Index() {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
-      <section className="container-wide mt-24 md:mt-32">
-        <SectionHeading eyebrow="Testimonials" title="What operators say." />
-        <div className="grid gap-6 md:grid-cols-3">
-          {testimonials.map((t) => (
-            <GlassCard key={t.name}>
-              <Quote className="h-6 w-6 text-primary/60" />
-              <p className="mt-4 text-base leading-relaxed">"{t.quote}"</p>
-              <div className="mt-6 flex items-center gap-3">
-                <div className="h-10 w-10 rounded-full bg-gradient-primary" aria-hidden />
-                <div>
-                  <div className="font-semibold text-sm">{t.name}</div>
-                  <div className="text-xs text-muted-foreground">{t.title}</div>
-                </div>
-                <div className="ml-auto flex gap-0.5">{[...Array(5)].map((_, i) => (<Star key={i} className="h-3 w-3 fill-primary text-primary" />))}</div>
-              </div>
-            </GlassCard>
-          ))}
-        </div>
-      </section>
-
       {/* SKILLS */}
       <section className="container-wide mt-24 md:mt-32">
         <SectionHeading eyebrow="Skills" title={<>The <span className="text-gradient">toolkit.</span></>} />
@@ -168,44 +146,12 @@ export default function Index() {
         </Tabs>
       </section>
 
-      {/* CERTIFICATIONS */}
-      <section className="container-wide mt-24 md:mt-32">
-        <SectionHeading eyebrow="Certifications" title="Continuously certified." />
-        <div className="flex flex-wrap justify-center gap-3">
-          {certifications.map((c) => (
-            <span key={c} className="rounded-full border border-border/60 bg-secondary/40 backdrop-blur px-4 py-2 text-sm">✓ {c}</span>
-          ))}
-        </div>
-      </section>
-
       {/* BLOG */}
       <section className="container-wide mt-24 md:mt-32">
         <SectionHeading eyebrow="Writing" title={<>Notes from <span className="text-gradient">the trenches.</span></>} />
-        <div className="grid gap-6 md:grid-cols-3">
-          {posts.slice(0, 3).map((p) => (
-            <Link key={p.slug} to={`/blog/${p.slug}`}>
-              <GlassCard className="h-full flex flex-col">
-                <div className="text-xs text-muted-foreground flex gap-3"><span>{p.date}</span><span>·</span><span>{p.read}</span></div>
-                <h3 className="mt-3 text-lg font-semibold">{p.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground flex-1">{p.excerpt}</p>
-                <div className="mt-4 inline-flex items-center gap-2 text-sm text-primary">Read <ArrowRight className="h-4 w-4" /></div>
-              </GlassCard>
-            </Link>
-          ))}
+        <div className="glass-strong rounded-2xl p-10 md:p-16 text-center">
+          <p className="text-lg text-muted-foreground">Own content coming soon.</p>
         </div>
-      </section>
-
-      {/* FAQ */}
-      <section className="container-narrow mt-24 md:mt-32">
-        <SectionHeading eyebrow="FAQ" title="Common questions." />
-        <Accordion type="single" collapsible className="w-full">
-          {faqs.map((f, i) => (
-            <AccordionItem key={f.q} value={`i-${i}`} className="glass rounded-2xl mb-3 border-0 px-6">
-              <AccordionTrigger className="text-left hover:no-underline">{f.q}</AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">{f.a}</AccordionContent>
-            </AccordionItem>
-          ))}
-        </Accordion>
       </section>
 
       {/* CTA */}
