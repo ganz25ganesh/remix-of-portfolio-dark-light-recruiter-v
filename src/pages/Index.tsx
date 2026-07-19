@@ -73,8 +73,8 @@ export default function Index() {
       {/* JOURNEY */}
       <section className="container-wide mt-24 md:mt-32">
         <SectionHeading
-          eyebrow="Pick your path"
-          title={<>Two audiences. <span className="text-gradient">One operator.</span></>}
+          eyebrow="Hiring?"
+          title={<>Everything you need to <span className="text-gradient">evaluate me.</span></>}
           subtitle="If you're hiring for a senior performance marketing role — here's the shortest path to what you need."
         />
         <div className="max-w-2xl mx-auto">
